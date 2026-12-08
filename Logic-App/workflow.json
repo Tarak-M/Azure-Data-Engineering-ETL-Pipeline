@@ -23,7 +23,7 @@
                     },
                     "method": "post",
                     "body": {
-                        "To": "taraksiri22@gmail.com",
+                        "To": "<ALERT_EMAIL>",
                         "Subject": "Pipeline Failed",
                         "Body": "<p class=\"editor-paragraph\">Pipeline has failed due to table issue</p>"
                     },
@@ -43,12 +43,12 @@
         "$connections": {
             "type": "Object",
             "value": {
-                "gmail": {
-                    "id": "/subscriptions/1d12af2a-88a9-453e-8b59-fdc2aca910d9/providers/Microsoft.Web/locations/eastus/managedApis/gmail",
-                    "connectionId": "/subscriptions/1d12af2a-88a9-453e-8b59-fdc2aca910d9/resourceGroups/Test-Rg/providers/Microsoft.Web/connections/gmail",
-                    "connectionName": "gmail",
-                    "connectionProperties": {}
-                }
+               "gmail": {
+                   "id": "/subscriptions/<SUBSCRIPTION_ID>/providers/Microsoft.Web/locations/eastus/managedApis/gmail",
+                   "connectionId": "/subscriptions/<SUBSCRIPTION_ID>/resourceGroups/<RESOURCE_GROUP>/providers/Microsoft.Web/connections/gmail",
+                   "connectionName": "gmail",
+                   "connectionProperties": {}
+               }
             }
         }
     }
